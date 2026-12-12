@@ -245,17 +245,17 @@ services:
     networks:
       - proxy-tier
 
-  watchtower:
-    image: nickfedor/watchtower:latest
-    container_name: watchtower
-    restart: unless-stopped
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
-    environment:
-      WATCHTOWER_CLEANUP: "true"
-      WATCHTOWER_SCHEDULE: "0 0 4 * * *"
-    networks:
-      - proxy-tier
+  #watchtower:
+  #  image: nickfedor/watchtower:latest
+  #  container_name: watchtower
+  #  restart: unless-stopped
+  #  volumes:
+  #    - /var/run/docker.sock:/var/run/docker.sock
+  #  environment:
+  #    WATCHTOWER_CLEANUP: "true"
+  #    WATCHTOWER_SCHEDULE: "0 0 4 * * *"
+  #  networks:
+  #    - proxy-tier
 
   homepage:
     image: ghcr.io/gethomepage/homepage:latest
